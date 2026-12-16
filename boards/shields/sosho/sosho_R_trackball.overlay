@@ -37,7 +37,7 @@ https://zmk.dev/docs/keymaps/input-processors
 	//隼追記（レイヤー6にスクロール機能追加、X方向反転）
     scroller {
         layers = <6>;
-        input-processors = <&zip_xy_scaler 1 160>,<&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,<&zip_xy_to_scroll_mapper>;
+        input-processors = <&zip_xy_scaler 1 40>,<&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,<&zip_xy_to_scroll_mapper>;
     };
 };
 
